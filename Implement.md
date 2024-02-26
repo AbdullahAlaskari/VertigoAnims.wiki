@@ -36,14 +36,14 @@ Pipe     | $1   |20
 
 |Type                   |Prefix     |Middle     |Suffix     |Example                                |
 |:---------------------:|:---------:|:---------:|:---------:|                                       |
-|Base Color             |t_         |--         |--         |                                       |
-|MOER                   |t_         |--         |_moer      |                                       |
-|Ambient Occlusion      |t_         |--         |_ao        |                                       |
-|Grayscale              |t_         |--         |_gr        |                                       |
-|2k atlases             |t_         |--         |_hq        |                                       |
-|Base Color with Alpha  |t_         |--         |_alpha     |                                       |
-|Map Texture            |t_         |_map       |--         |                                       |
-|Map Texture With Alpha |t_         |_map       |_alpha     |                                       |
+|Base Color             |t_         |--         |--         |   tex                                    |
+|MOER                   |t_         |--         |_moer      |      tex                                 |
+|Ambient Occlusion      |t_         |--         |_ao        |         tex                              |
+|Grayscale              |t_         |--         |_gr        |            tex                           |
+|2k atlases             |t_         |--         |_hq        |               tex                        |
+|Base Color with Alpha  |t_         |--         |_alpha     |                  tex                     |
+|Map Texture            |t_         |_map       |--         |                     tex                  |
+|Map Texture With Alpha |t_         |_map       |_alpha     |                        tex               |
 
 
 
