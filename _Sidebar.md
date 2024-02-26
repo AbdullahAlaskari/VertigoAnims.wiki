@@ -1,2 +1,2 @@
-This is an example sidebar
-[Bible](./Style Guide.md)
+- Home
+- [Style Guide](./Style Guide.md)
