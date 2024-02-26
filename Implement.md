@@ -8,7 +8,7 @@ Phone    | $12  |20
 Pipe     | $1   |20
 
 
- Weapon Implementation Checklist
+- Weapon Implementation Checklist
     - Mesh
         - Material
         - Textures
