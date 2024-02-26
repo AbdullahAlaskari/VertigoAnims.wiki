@@ -1,3 +1,3 @@
-- [Home](./Home.md)
-- [Style Guide](./StyleGuide.md)
-- [Implementation](./Implement.md)
+- [Home](Home.md)
+- [Style Guide](StyleGuide.md)
+- [Implementation](Implement.md)
