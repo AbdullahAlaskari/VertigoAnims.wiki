@@ -1,2 +1,2 @@
-- Home
+- [Home](./Home.md)
 - [Style Guide](./Style Guide.md)
