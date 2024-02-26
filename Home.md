@@ -1,5 +1,7 @@
-Welcome to the VertigoAnims wiki!
-This goes to implementation
+# Vertigo Wiki
+Welcome to the Vertigo wiki!
+
+This goes to [Implementation](https://github.com/AbdullahAlaskari/VertigoAnims/wiki/Implement)
 
 # Welcome to StackEdit!
 
