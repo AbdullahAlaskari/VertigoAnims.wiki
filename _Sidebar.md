@@ -1,4 +1,4 @@
-- [Home](Home)
+- [Home](/Home)
 
 - [Style Guide](/StyleGuide)
     - [Terminology](/StyleGuide#Terminology)
@@ -6,5 +6,5 @@
     - [Asset Naming Convention](styleguide/StyleGuide_AssetNamingConvention)
     - [Folders](styleguide/StyleGuide_Folders)
 
-- [Implementation](Implement)
-    - [Textures](Implement#Textures)
+- [Implementation](/Implement)
+    - [Textures](/Implement#Textures)
