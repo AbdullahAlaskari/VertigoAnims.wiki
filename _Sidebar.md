@@ -1,10 +1,13 @@
 - [Home](Home)
 
 - [Style Guide](StyleGuide)
-    - [Terminology](StyleGuide#Terminology)
-    - [Principles](styleguide/Principles)
-    - [Asset Naming Convention](styleguide/AssetNamingConvention)
-    - [Folders](styleguide/Folders)
+    - [Terminology](Terminology)
+    - [Principles](Principles)
+    - [Asset Naming Convention](AssetNamingConvention)
+    - [Folders](Folders)
 
 - [Implementation](Implement)
-    - [Textures](Implement#Textures)
+    - [Textures](Textures)
+
+
+()
