@@ -1,4 +1,4 @@
 - [Home](Home)
-- [Style Guide](style_guide/StyleGuide)
+- [Style Guide](/style_guide/StyleGuide)
 - [Implementation](Implement)
     - [Textures](Implement#Textures)
