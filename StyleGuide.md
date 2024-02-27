@@ -10,9 +10,8 @@ An Identifier is anything that resembles or serves as a "name". For example, the
 
 
 <details>
-    <summary>Style Guide</summary>
+    <summary>[Style Guide](StyleGuide)</summary>
     
-- [Style Guide](StyleGuide)
     - [Terminology](StyleGuide#Terminology)
     - [Principles](StyleGuide_Principles)
     - [Asset Naming Convention](StyleGuide_AssetNamingConvention)
