@@ -7,7 +7,7 @@ Each asset type has it’s own prefix. Materials have “m_“, textures have �
 
 ## Base Asset Name
 
-[AssetTypePrefix]_[AssetName]_[Descriptor]_[OptionalVarientLetterOrNumber]
+[AssetTypePrefix]\_[AssetName]\_[Descriptor]\_[OptionalVarientLetterOrNumber]
 
 
 In general, assets will follow this structure. In-depth naming structure and style will be explained in each asset type section.
