@@ -1,6 +1,6 @@
 - [Home](/Home)
 
-- [Style Guide](/StyleGuide)
+- [Style Guide](StyleGuide)
     - [Terminology](/StyleGuide#Terminology)
     - [Principles](/styleguide/Principles)
     - [Asset Naming Convention](/styleguide/AssetNamingConvention)
