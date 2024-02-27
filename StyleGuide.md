@@ -10,7 +10,7 @@ An Identifier is anything that resembles or serves as a "name". For example, the
 
 
 <details>
-    <summery>Style Guide</summery>
+    <summary>Style Guide</summary>
     
 - [Style Guide](StyleGuide)
     - [Terminology](StyleGuide#Terminology)
