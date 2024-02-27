@@ -2,3 +2,4 @@
 StyleGuide.md: StyleGuideLanding.md
 StyleGuideLanding.md: StyleGuide.md
 styleguide/StyleGuide_AssetNamingConvention.md: styleguide/AssetNamingConvention.md
+styleguide/StyleGuide_Principles.md: styleguide/Principles.md
