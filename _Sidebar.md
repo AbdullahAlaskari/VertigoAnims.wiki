@@ -2,9 +2,9 @@
 
 - [Style Guide](StyleGuide)
     - [Terminology](StyleGuide#Terminology)
-    - [Principles](StyleGuide_Principles)
-    - [Asset Naming Convention](StyleGuide_AssetNamingConvention)
-    - [Folders](StyleGuide_Folders)
+    - [Principles](styleguide/StyleGuide_Principles)
+    - [Asset Naming Convention](styleguide/StyleGuide_AssetNamingConvention)
+    - [Folders](styleguide/StyleGuide_Folders)
 
 - [Implementation](Implement)
     - [Textures](Implement#Textures)
