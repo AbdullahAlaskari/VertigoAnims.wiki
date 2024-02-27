@@ -10,4 +10,4 @@
     - [Textures](Textures)
 
 
-[AssetNamingConvention](https://github.com/AbdullahAlaskari/VertigoAnims/wiki/AssetNamingConvention)
+[AssetNamingConvention]: https://github.com/AbdullahAlaskari/VertigoAnims/wiki/AssetNamingConvention
