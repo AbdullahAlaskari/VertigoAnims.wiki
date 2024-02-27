@@ -1,3 +1,4 @@
 ---
 StyleGuide.md: StyleGuideLanding.md
 StyleGuideLanding.md: StyleGuide.md
+styleguide/StyleGuide_AssetNamingConvention.md: styleguide/AssetNamingConvention.md
