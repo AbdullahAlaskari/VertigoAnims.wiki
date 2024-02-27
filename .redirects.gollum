@@ -1,2 +1,3 @@
 ---
 StyleGuide.md: StyleGuideLanding.md
+StyleGuideLanding.md: StyleGuide.md
