@@ -6,8 +6,7 @@ If you are working on a project or with a team that has a pre-existing style gui
 
 Style guides should be living documents. You should propose style guide changes to an existing style guide if you feel the change benefits all usages.
 
-"Arguments over style are pointless. There should be a style guide, and you should follow it."
-Rebecca Murphey
+"Arguments over style are pointless. There should be a style guide, and you should follow it." Rebecca Murphey
 
 
 ## All structure, assets, and code in any Unity project should look like a single person created it, no matter how many people contributed
