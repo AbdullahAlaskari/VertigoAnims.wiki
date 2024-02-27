@@ -1,7 +1,7 @@
 - [Home](/Home)
 
-- [Style Guide](/StyleGuide)
-    - [Terminology](/StyleGuide#Terminology)
+- [Style Guide](/StyleGuideLanding)
+    - [Terminology](/StyleGuideLanding#Terminology)
     - [Principles](styleguide/StyleGuide_Principles)
     - [Asset Naming Convention](styleguide/StyleGuide_AssetNamingConvention)
     - [Folders](styleguide/StyleGuide_Folders)
