@@ -1,4 +1,3 @@
-
 Assets require the correct naming structure in order to automate mundane tasks such as import settings, Prefab setup and so on.
 
 Each asset type has it’s own prefix. Materials have “m_“, textures have “t_” and so on.
