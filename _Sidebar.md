@@ -6,7 +6,7 @@
     - [Asset Naming Convention][AssetNamingConvention]
     - [Folders][Folders]
 
-- [Implementation](Implement)
+- [Implementation][Implement]
 
 
 [Main]: https://github.com/AbdullahAlaskari/VertigoAnims/wiki/Home
