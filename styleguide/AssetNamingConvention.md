@@ -35,3 +35,24 @@ In general, assets will follow this structure. In-depth naming structure and sty
 |Map Scene              |lvl_   |--         |All scenes containing maps    |
 |Game Logic Scene       |lvl_   |_gameplay  |All scenes containing gamemode specific objects and logic  |
 |Menu/UI Scenes         |lvl_   |_ui        |Scenes not containing levels but rather UI and loading |
+
+### Animation
+
+|Asset                      |Prefix     |Suffix |Notes  |
+|:---                       |:---:      |:---:  |:---   |
+|Animator                   |a_         |--     |       |
+|Animation Clip             |ac_        |--     |Suffix is based on animation clip type and name ex: _fp, tp    |
+|AnimatorControllerOverride |ao_        |--     |       |
+|Skinned Mesh               |sk_        |--     |       |
+|Animation FirstPerson      |ac_ or sk_ |_fp    |Prefix is based on weither it is a clip or an FBX more details in the sections |
+|Animation ThirdPerson      |ac_        |_tp    |       |
+|Animation Camera           |ac_        |_cam   |       |
+|Animation VictoryPose      |ac_        |_vp    |       |
+|Animation VictoryPose      |ac_        |_vp    |       |
+|Animation Menu             |ac_        |_menu  |       |
+|Empty/Null                 |socket_    |--     |Such as weapon holders and helmet parent   |
+
+
+## Naming Per Asset
+
+
