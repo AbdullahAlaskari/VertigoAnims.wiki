@@ -4,6 +4,8 @@ Each asset type has it’s own prefix. Materials have “m_“, textures have �
 
 ## Base Asset Name
 
+Core Naming Structure
+
 [**AssetTypePrefix**]\_[**AssetName**]\_[**Descriptor**]\_[**OptionalVarientLetterOrNumber**]
 
 In general, assets will follow this structure. In-depth naming structure and style will be explained in each asset type section.
@@ -54,5 +56,26 @@ In general, assets will follow this structure. In-depth naming structure and sty
 
 
 ## Naming Per Asset
+
+
+### Characters
+
+Character Name Template
+
+- File
+    - sk\_char\_[**Name**]\_[**ConditionalDescriptor**]
+- Folder
+    - char\_[**Name**]
+
+
+- [**Name**] Character name
+    - Tokyo     ==> sk\_char\_**tokyo**
+    - Dr Chem   ==> sk\_char\_**dr\_chem**
+- [**ConditionalDescriptor**] This is used for skinned mesh objects of the character to define what that mesh is
+    - Mesh Object ==> sk\_char\_tokyo\_**mesh**
+    - Victory Pose ==> sk\_char\_dr\_chem\_**vp**
+
+Examples in the table below
+
 
 
