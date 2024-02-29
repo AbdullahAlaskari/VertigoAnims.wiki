@@ -89,7 +89,7 @@ Name Template
 |Material High  |m\_        |\_high     |**m\_**char\_sergeant**\_high**        |
 |Material Low   |m\_        |\_low      |**m\_**char\_sergeant**\_low**         |
 |Texture OPN    |t\_        |\_ao       |**t\_**char\_sergeant**\_ao**          |
-|UI Icon        |ui\_icon\_ |--         |**ui\_icon\_**char\_sergeant           |
+|UI Icon        |ui\_icon\_ |--         |**ui\_icon**\_char\_sergeant           |
 
 <br>
 
