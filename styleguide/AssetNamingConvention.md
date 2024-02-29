@@ -100,7 +100,7 @@ Name Template
 
 
 - File
-    - sk\_[**Type**]]\_[**Name**]\_[**ConditionalDescriptor**]
+    - sk\_[**Type**]\_[**Name**]\_[**ConditionalDescriptor**]
 - Folder
     - [**Type**]\_[**Name**]
 
