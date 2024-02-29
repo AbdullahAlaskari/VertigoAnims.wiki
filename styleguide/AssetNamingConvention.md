@@ -61,7 +61,7 @@ Core Naming Structure
 
 ### Characters
 
-Character Name Template
+Name Template
 
 - File
     - sk\_char\_[**Name**]\_[**ConditionalDescriptor**]
@@ -79,13 +79,50 @@ Character Name Template
 
 #### Character Assets breakdown
 
+>In these examples **sergeant** is the character's name
+
 |Asset          |Prefix     |Suffix     |Example    |
 |:---           |:---:      |:---:      |:---       |
-|Mesh           |sk\_       |\_mesh     |sk\_==char\_sergeant==\_mesh       |
+|Mesh           |sk\_       |\_mesh     |sk\_char\_sergeant\_mesh       |
 |Arms           |sk\_       |\_arms\_fp |sk\_char\_sergeant\_arms\_fp   |
 |Victory Pose   |sk\_       |\_anim\_vp |sk\_char\_sergeant\_anim\_vp   |
 |OPN            |t\_        |\_ao       |t\_char\_sergeant\_ao          |
 |UI Icon        |ui\_icon\_ |--         |ui\_icon\_char\_sergeant       |
 |Material High  |m\_        |\_high     |m\_char\_sergeant\_high        |
 |Material Low   |m\_        |\_low      |m\_char\_sergeant\_low         |
+
+<br>
+
+### Weapons
+
+Name Template
+
+<details>
+<summary>Polygon</summary>
+- File
+    - sk\_[**Type**]]\_[**Name**]\_[**ConditionalDescriptor**]
+- Folder
+    - [**Type**]\_[**Name**]
+
+<br>
+
+- [**Name**] Character name
+    - Tokyo     ==> sk\_char\_**tokyo**
+    - Dr Chem   ==> sk\_char\_**dr\_chem**
+- [**ConditionalDescriptor**] This is used for skinned mesh objects of the character to define what that mesh is
+    - Mesh Object ==> sk\_char\_tokyo\_**mesh**
+    - Victory Pose ==> sk\_char\_dr\_chem\_**vp**
+    - 
+
+|Asset          |Prefix     |Suffix     |Example    |
+|:---           |:---:      |:---:      |:---       |
+|Mesh           |sk\_       |\_mesh     |sk\_char\_sergeant\_mesh       |
+|Arms           |sk\_       |\_arms\_fp |sk\_char\_sergeant\_arms\_fp   |
+|Victory Pose   |sk\_       |\_anim\_vp |sk\_char\_sergeant\_anim\_vp   |
+|OPN            |t\_        |\_ao       |t\_char\_sergeant\_ao          |
+|UI Icon        |ui\_icon\_ |--         |ui\_icon\_char\_sergeant       |
+|Material High  |m\_        |\_high     |m\_char\_sergeant\_high        |
+|Material Low   |m\_        |\_low      |m\_char\_sergeant\_low         |
+
+<details>
 
