@@ -8,7 +8,8 @@ Core Naming Structure
 
 [**AssetTypePrefix**]\_[**AssetName**]\_[**Descriptor**]\_[**OptionalVarientLetterOrNumber**]
 
-In general, assets will follow this structure. In-depth naming structure and style will be explained in each asset type section.
+> In general, assets will follow this structure. In-depth naming structure and style will be explained in each asset type section.
+
 
 - **[AssetTypePrefix]** Identifies the type of Asset, refer to the table below for details.
 - **[AssetName]** The name of the Asset, more in depth in the Asset Category section.
@@ -67,6 +68,7 @@ Character Name Template
 - Folder
     - char\_[**Name**]
 
+<br>
 
 - [**Name**] Character name
     - Tokyo     ==> sk\_char\_**tokyo**
@@ -75,7 +77,15 @@ Character Name Template
     - Mesh Object ==> sk\_char\_tokyo\_**mesh**
     - Victory Pose ==> sk\_char\_dr\_chem\_**vp**
 
-Examples in the table below
+#### Character Assets breakdown
 
-
+|Asset          |Prefix     |Suffix     |Example    |
+|:---           |:---:      |:---:      |:---       |
+|Mesh           |sk\_       |\_mesh     |sk\_==char\_sergeant==\_mesh       |
+|Arms           |sk\_       |\_arms\_fp |sk\_char\_sergeant\_arms\_fp   |
+|Victory Pose   |sk\_       |\_anim\_vp |sk\_char\_sergeant\_anim\_vp   |
+|OPN            |t\_        |\_ao       |t\_char\_sergeant\_ao          |
+|UI Icon        |ui\_icon\_ |--         |ui\_icon\_char\_sergeant       |
+|Material High  |m\_        |\_high     |m\_char\_sergeant\_high        |
+|Material Low   |m\_        |\_low      |m\_char\_sergeant\_low         |
 
