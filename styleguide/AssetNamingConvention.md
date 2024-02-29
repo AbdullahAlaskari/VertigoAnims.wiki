@@ -99,6 +99,7 @@ Name Template
 
 <details>
 <summary>Polygon</summary>
+
 - File
     - sk\_[**Type**]]\_[**Name**]\_[**ConditionalDescriptor**]
 - Folder
