@@ -73,23 +73,23 @@ Name Template
 - [**Name**] Character name
     - Tokyo     ==> sk\_char\_**tokyo**
     - Dr Chem   ==> sk\_char\_**dr\_chem**
-- [**ConditionalDescriptor**] This is used for skinned mesh objects of the character to define what that mesh is
+- [**ConditionalDescriptor**] This is used for skinned mesh or skeleton(Bones) objects of the character to define what that object is
     - Mesh Object ==> sk\_char\_tokyo\_**mesh**
     - Victory Pose ==> sk\_char\_dr\_chem\_**vp**
 
 #### Character Assets breakdown
 
->In these examples **sergeant** is the character's name
+>In these examples **"sergeant"** is the character's name
 
 |Asset          |Prefix     |Suffix     |Example    |
 |:---           |:---:      |:---:      |:---       |
-|Mesh           |sk\_       |\_mesh     |sk\_char\_sergeant\_mesh       |
-|Arms           |sk\_       |\_arms\_fp |sk\_char\_sergeant\_arms\_fp   |
-|Victory Pose   |sk\_       |\_anim\_vp |sk\_char\_sergeant\_anim\_vp   |
-|OPN            |t\_        |\_ao       |t\_char\_sergeant\_ao          |
-|UI Icon        |ui\_icon\_ |--         |ui\_icon\_char\_sergeant       |
-|Material High  |m\_        |\_high     |m\_char\_sergeant\_high        |
-|Material Low   |m\_        |\_low      |m\_char\_sergeant\_low         |
+|Mesh           |sk\_       |\_mesh     |**sk\_**char\_sergeant**\_mesh**       |
+|Arms           |sk\_       |\_arms\_fp |**sk\_**char\_sergeant**\_arms\_fp**   |
+|Victory Pose   |sk\_       |\_anim\_vp |**sk\_**char\_sergeant**\_anim\_vp**   |
+|Material High  |m\_        |\_high     |**m\_**char\_sergeant**\_high**        |
+|Material Low   |m\_        |\_low      |**m\_**char\_sergeant**\_low**         |
+|Texture OPN    |t\_        |\_ao       |**t\_**char\_sergeant**\_ao**          |
+|UI Icon        |ui\_icon\_ |--         |**ui\_icon\_**char\_sergeant           |
 
 <br>
 
@@ -97,10 +97,7 @@ Name Template
 
 Name Template
 
-<details>
-<summary>Polygon</summary>
 
-<br>
 
 - File
     - sk\_[**Type**]]\_[**Name**]\_[**ConditionalDescriptor**]
@@ -109,22 +106,33 @@ Name Template
 
 <br>
 
-- [**Name**] Character name
-    - Tokyo     ==> sk\_char\_**tokyo**
-    - Dr Chem   ==> sk\_char\_**dr\_chem**
-- [**ConditionalDescriptor**] This is used for skinned mesh objects of the character to define what that mesh is
+- [**Type**] Weapon Type
+    - Ranged    ==> sk\_**ranged**\_hunter
+    - Primary   ==> sk\_**primary**\_dash
+- [**Name**] Weapon name
+    - Hunter    ==> sk\_ranged\_**hunter**
+    - Dash      ==> sk\_primary\_**dash**
+- [**ConditionalDescriptor**] This is used for skinned mesh or skeleton(Bones) objects of the weapon to define what that object is
     - Mesh Object ==> sk\_char\_tokyo\_**mesh**
-    - Victory Pose ==> sk\_char\_dr\_chem\_**vp**
+    - First ==> sk\_char\_dr\_chem\_**vp**
 
-|Asset          |Prefix     |Suffix     |Example    |
-|:---           |:---:      |:---:      |:---       |
-|Mesh           |sk\_       |\_mesh     |sk\_char\_sergeant\_mesh       |
-|Arms           |sk\_       |\_arms\_fp |sk\_char\_sergeant\_arms\_fp   |
-|Victory Pose   |sk\_       |\_anim\_vp |sk\_char\_sergeant\_anim\_vp   |
-|OPN            |t\_        |\_ao       |t\_char\_sergeant\_ao          |
-|UI Icon        |ui\_icon\_ |--         |ui\_icon\_char\_sergeant       |
-|Material High  |m\_        |\_high     |m\_char\_sergeant\_high        |
-|Material Low   |m\_        |\_low      |m\_char\_sergeant\_low         |
+> In these examples **"dash"** is the weapon's name   
+> and **"primary"** is the weapon's type
 
-</details>
+|Asset                  |Prefix |Suffix             |Example    |
+|:---                   |:---:  |:---:              |:---       |
+|Mesh                   |sk_    |\_mesh             |**sk\_**primary\_dash**\_mesh**
+|First Person Animation |sk_    |\_anim\_fp         |**sk\_**primary\_dash**\_anim\_fp**
+|Camera Animation       |sk_    |\_anim\_cam        |**sk\_**primary\_dash**\_anim\_cam**
+|Third Person Animation |sk_    |\_anim\_tp         |**sk\_**primary\_dash**\_anim\_tp**
+|Sprint Animation       |sk_    |\_anim\_sprint\_tp |**sk\_**primary\_dash**\_anim\_sprint\_tp**
+|Menu Pose              |sk_    |\_anim\_menu       |**sk\_**primary\_dash**\_anim\_menu**
+|Animator Override Cam  |ao_    |\_cam              |**ao\_**primary\_dash**\_cam**
+|Animator Override FP   |ao_    |\_fp               |**ao\_**primary\_dash**\_fp**
+|Animator Override Menu |ao_    |\_menu             |**ao\_**primary\_dash**\_menu**
+|Animator Override TP   |ao_    |\_tp               |**ao\_**primary\_dash**\_tp**
+|Animator Override VP   |ao_    |\_vp               |**ao\_**primary\_dash**\_vp**
+|Material High          |m_     |\_high             |**m\_**primary\_dash**\_high**
+|Material Low           |m_     |\_low              |**m\_**primary\_dash**\_low**
+|Texture OPN            |t_     |\_ao               |**t\_**primary\_dash**\_ao**
 
