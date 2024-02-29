@@ -100,6 +100,8 @@ Name Template
 <details>
 <summary>Polygon</summary>
 
+<br>
+
 - File
     - sk\_[**Type**]]\_[**Name**]\_[**ConditionalDescriptor**]
 - Folder
@@ -113,7 +115,6 @@ Name Template
 - [**ConditionalDescriptor**] This is used for skinned mesh objects of the character to define what that mesh is
     - Mesh Object ==> sk\_char\_tokyo\_**mesh**
     - Victory Pose ==> sk\_char\_dr\_chem\_**vp**
-    - 
 
 |Asset          |Prefix     |Suffix     |Example    |
 |:---           |:---:      |:---:      |:---       |
@@ -125,5 +126,5 @@ Name Template
 |Material High  |m\_        |\_high     |m\_char\_sergeant\_high        |
 |Material Low   |m\_        |\_low      |m\_char\_sergeant\_low         |
 
-<details>
+</details>
 
