@@ -101,13 +101,13 @@ Name Template
     - Tokyo     ==> sk\_char\_**_sergeant**
 - [**ConditionalDescriptor**] This discribes which mesh is this, this is used alongside the head hair mesh system to hide different parts based on eqipped mask
     - Head No Hair ==> sk\_char\_sergeant\_**none**
-    - Head No Hair ==> sk\_char\_sergeant\_**full**
+    - Head Hair ==> sk\_char\_sergeant\_**full**
 - [**Outline**] This identifies the mesh if it is an outline mesh or not. Outline meshes are used in unity to create an outline around the character 
     - Head No Hair ==> sk\_char\_sergeant\_none\_**outline**
-    - Head No Hair ==> sk\_char\_sergeant\_full\_**outline**
+    - Head Hair ==> sk\_char\_sergeant\_full\_**outline**
 - [**Number**] This is used to specify which LOD is it.
-    - Head No Hair ==> sk\_char\_sergeant\_none\_
-    - Head No Hair ==> sk\_char\_sergeant\_full
+    - Head No Hair ==> sk\_char\_sergeant\_none\_LOD**0**
+    - Head Hair ==> sk\_char\_sergeant\_full_LOD**0**
 
 >Note that LOD naming must be ALL UPPERCASE LETTERS such as LOD0, LOD1
 
