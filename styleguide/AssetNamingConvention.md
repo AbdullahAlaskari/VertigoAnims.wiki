@@ -107,20 +107,21 @@ Name Template
     - Head Hair ==> sk\_char\_sergeant\_full\_**outline**
 - [**Number**] This is used to specify which LOD is it.
     - Head No Hair ==> sk\_char\_sergeant\_none\_LOD**0**
-    - Head Hair ==> sk\_char\_sergeant\_full_LOD**0**
+    - Head Hair ==> sk\_char\_sergeant\_full_LOD**1**
 
 >Note that LOD naming must be ALL UPPERCASE LETTERS such as LOD0, LOD1
 
 
 |Mesh           |Identifier |Suffix     |Example    |
 |:---           |:---:      |:---:      |:---       |
-|Body           |sk\_       |\_mesh     |**sk\_**char\_sergeant**\_mesh**       |
-|Arms           |sk\_       |\_arms\_fp |**sk\_**char\_sergeant**\_arms\_fp**   |
-|Victory Pose   |sk\_       |\_anim\_vp |**sk\_**char\_sergeant**\_anim\_vp**   |
-|Material High  |m\_        |\_high     |**m\_**char\_sergeant**\_high**        |
-|Material Low   |m\_        |\_low      |**m\_**char\_sergeant**\_low**         |
-|Texture OPN    |t\_        |\_ao       |**t\_**char\_sergeant**\_ao**          |
-|UI Icon        |ui\_icon\_ |--         |**ui\_icon**\_char\_sergeant           |
+|Body           |--         |\_LOD0     |sk\_char\_sergeant**\_LOD0**           |
+|Hair           |\_hair     |\_LOD0     |sk\_char\_sergeant**\_hair\_LOD0**     |
+|None           |\_none     |\_LOD0     |sk\_char\_sergeant**\_none\_LOD0**     |
+|Beard          |\_beard    |\_LOD0     |sk\_char\_sergeant**\_beard\_LOD0**    |
+|Full           |\_full     |\_LOD0     |sk\_char\_sergeant**\_full\_LOD0**     |
+|Arms FP        |\_arms\_fp |\_LOD0     |sk\_char\_sergeant**\_arms\_fp\_LOD0** |
+
+> Arms FP is used as it's own mesh
 
 <br>
 
