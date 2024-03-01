@@ -93,6 +93,37 @@ Name Template
 
 <br>
 
+#### Character Mesh Naming
+
+- sk\_char\_[**Name**]\_[**ConditionalDescriptor**]\_[**Outline**]\_LOD[**Number**]
+
+- [**Name**] Character name
+    - Tokyo     ==> sk\_char\_**_sergeant**
+- [**ConditionalDescriptor**] This discribes which mesh is this, this is used alongside the head hair mesh system to hide different parts based on eqipped mask
+    - Head No Hair ==> sk\_char\_sergeant\_**none**
+    - Head No Hair ==> sk\_char\_sergeant\_**full**
+- [**Outline**] This identifies the mesh if it is an outline mesh or not. Outline meshes are used in unity to create an outline around the character 
+    - Head No Hair ==> sk\_char\_sergeant\_none\_**outline**
+    - Head No Hair ==> sk\_char\_sergeant\_full\_**outline**
+- [**Number**] This is used to specify which LOD is it.
+    - Head No Hair ==> sk\_char\_sergeant\_none\_
+    - Head No Hair ==> sk\_char\_sergeant\_full
+
+>Note that LOD naming must be ALL UPPERCASE LETTERS such as LOD0, LOD1
+
+
+|Mesh           |Identifier |Suffix     |Example    |
+|:---           |:---:      |:---:      |:---       |
+|Body           |sk\_       |\_mesh     |**sk\_**char\_sergeant**\_mesh**       |
+|Arms           |sk\_       |\_arms\_fp |**sk\_**char\_sergeant**\_arms\_fp**   |
+|Victory Pose   |sk\_       |\_anim\_vp |**sk\_**char\_sergeant**\_anim\_vp**   |
+|Material High  |m\_        |\_high     |**m\_**char\_sergeant**\_high**        |
+|Material Low   |m\_        |\_low      |**m\_**char\_sergeant**\_low**         |
+|Texture OPN    |t\_        |\_ao       |**t\_**char\_sergeant**\_ao**          |
+|UI Icon        |ui\_icon\_ |--         |**ui\_icon**\_char\_sergeant           |
+
+<br>
+
 ### Weapons
 
 Name Template
