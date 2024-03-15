@@ -11,6 +11,7 @@ UI Naming
 
 [ui_event_logo_event](https://github.com/AbdullahAlaskari/VertigoAnims/images/ui_event_logo_event.png "Logo Text")
 
+[ui_event_logo_event 2](https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/ui_event_logo_event.png "Logo Text")
 > **ProTip:** You can disable any **Markdown extension** in the **File properties** dialog.
 
 
