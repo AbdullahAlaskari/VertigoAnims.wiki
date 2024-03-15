@@ -4,9 +4,9 @@ Welcome to the Vertigo wiki!
 This goes to [Implementation](https://github.com/AbdullahAlaskari/VertigoAnims/wiki/Implement)
 
 UI Naming
-|Asset                  |Prefix |Suffix             |Example    |
-|:---                   |:---:  |:---:              |:---       |
-
+|Asset                              |Image          |
+|:---                               |:---:          |
+|Splash BG                          |               |
 
 > **ProTip:** You can disable any **Markdown extension** in the **File properties** dialog.
 
