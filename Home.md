@@ -8,7 +8,6 @@ UI Naming
 |:---                               |:---:          |
 |ui_event_logo_event                |![ui_event_logo_event][ui_event_logo_event]    |
 |ui_event_splash_bg                 |![ui_event_splash_bg][ui_event_splash_bg]      |
-|ui_event_logo_event                |![ui_event_logo_event][ui_event_logo_event]    |
 
 
 
