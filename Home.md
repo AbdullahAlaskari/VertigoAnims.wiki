@@ -6,12 +6,15 @@ This goes to [Implementation](https://github.com/AbdullahAlaskari/VertigoAnims/w
 UI Naming
 |Asset                              |Image          |
 |:---                               |:---:          |
-|Splash BG                          |![ui_event_logo_event][ui_event_logo_event]    |
+|ui_event_logo_event                |![ui_event_logo_event][ui_event_logo_event]    |
+|ui_event_splash_bg                 |![ui_event_splash_bg][ui_event_splash_bg]      |
+|ui_event_logo_event                |![ui_event_logo_event][ui_event_logo_event]    |
 
 
 
 
 [ui_event_logo_event]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/ui_event_logo_event.png
+[ui_event_splash_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/ui_event_splash_bg.png
 
 > **ProTip:** You can disable any **Markdown extension** in the **File properties** dialog.
 
