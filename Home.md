@@ -54,7 +54,7 @@ UI Naming
 [ui_lucky_draw_background]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_background.png
 [ui_lucky_draw_center_background]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_center_background.png
 [ui_lucky_draw_center_needle]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_center_needle.png
-[ui_lucky_draw_frame]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_frame .png
+[ui_lucky_draw_frame]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_frame.png
 [ui_lucky_draw_icon]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_icon.png
 [ui_lucky_draw_logo]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_logo.png
 [ui_lucky_draw_panel_bottom]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_panel_bottom.png
