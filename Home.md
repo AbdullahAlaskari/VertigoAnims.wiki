@@ -14,9 +14,9 @@ UI Naming
 |ui\_lucky\_draw\_logo                              |
 |ui\_lucky\_draw\_button                            |
 |ui\_lucky\_draw\_bg                                |
-|ui\_lucky\_draw\_icon                              |
 |ui\_lucky\_draw\_center\_[**background**]          |
 |ui\_lucky\_draw\_center\_[**needle**]              |
+|ui\_lucky\_draw\_icon                              |
 |ui\_lucky\_draw\_popup\_call\_to\_action\_bg       |
 |ui\_lucky\_draw\_popup\_button\_x                  |
 |ui\_lucky\_draw\_popup\_button\_go                 |
