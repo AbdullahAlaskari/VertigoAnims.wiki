@@ -9,6 +9,16 @@ UI Naming
 |ui_event_logo                      |![ui_event_logo][ui_event_logo]                |
 |ui_event_splash_bg                 |![ui_event_splash_bg][ui_event_splash_bg]      |
 
+ui_lucky_draw_frame
+ui_lucky_draw_logo
+ui_lucky_draw_button
+ui_lucky_draw_bg
+ui_event_logo_small
+ui_lucky_draw_icon
+lucky_draw_popup_call_to_action_bg
+lucky_draw_popup_button_x
+lucky_draw_popup_button_go
+
 
 
 
