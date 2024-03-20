@@ -9,15 +9,48 @@ UI Naming
 |ui_event_logo                      |![ui_event_logo][ui_event_logo]                |
 |ui_event_splash_bg                 |![ui_event_splash_bg][ui_event_splash_bg]      |
 
-ui_lucky_draw_frame
-ui_lucky_draw_logo
-ui_lucky_draw_button
-ui_lucky_draw_bg
-ui_event_logo_small
-ui_lucky_draw_icon
-lucky_draw_popup_call_to_action_bg
-lucky_draw_popup_button_x
-lucky_draw_popup_button_go
+- ui_lucky_draw_frame
+- ui_lucky_draw_logo
+- ui_lucky_draw_button
+- ui_lucky_draw_bg
+- ui_lucky_draw_icon
+- ui_lucky_draw_popup_call_to_action_bg
+- ui_lucky_draw_popup_button_x
+- ui_lucky_draw_popup_button_go
+- ui_event_logo_small
+- ui_event_popup_offer_background
+- ui_event_popup_offer_frame_item
+- ui_event_popup_offer_frame_time
+- ui_event_popup_offer_frame_title
+- ui_event_popop_offer_showroom
+- ui_event_popup_offer_button_x
+- ui_event_popup_offer_button_purchase
+- ui_event_popup_offer_value_tag
+- ui_generic_bg_milestone
+- ui_event_popup_generic_background
+- ui_event_popup_generic_frame_item
+- ui_event_battlepass_background
+- ui_event_battlepass_icon_progress_indicator
+- ui_event_logo_small
+- ui_event_battlepass_popup_info
+- ui_event_battlepass_popup_button_x
+- ui_event_logo_big
+- ui_event_battlepass_popup_premium
+- ui_event_battlepass_popup_button_x
+- ui_event_cardgame_popup_background
+- ui_event_logo_big
+- ui_event_cardgame_zone_super_30
+- ui_event_cardgame_zone_super_60
+- ui_event_splash_background
+- ui_event_logo_big
+- ui_game_logo_small
+- ui_event_menu_background_render
+- ui_event_menu_background_studio
+- ui_event_popup_reward_free_background
+- ui_event_logo_big
+
+
+
 
 
 
