@@ -4,44 +4,45 @@ Welcome to the Vertigo wiki!
 This goes to [Implementation](https://github.com/AbdullahAlaskari/VertigoAnims/wiki/Implement)
 
 UI Naming
-|Asset                              |Image          |
-|:---                               |:---:          |
-|ui_event_logo                      |![ui_event_logo][ui_event_logo]                |
-|ui_event_splash_bg                 |![ui_event_splash_bg][ui_event_splash_bg]      |
-|ui_lucky_draw_frame
-|ui_lucky_draw_logo
-|ui_lucky_draw_button
-|ui_lucky_draw_bg
-|ui_lucky_draw_icon
-|ui_lucky_draw_popup_call_to_action_bg
-|ui_lucky_draw_popup_button_x
-|ui_lucky_draw_popup_button_go
-|ui_event_popup_offer_background
-|ui_event_popup_offer_frame_item
-|ui_event_popup_offer_frame_time
-|ui_event_popup_offer_frame_title
-|ui_event_popop_offer_showroom
-|ui_event_popup_offer_button_x
-|ui_event_popup_offer_button_purchase
-|ui_event_popup_offer_value_tag
-|ui_event_popup_generic_background
-|ui_event_popup_generic_frame_item
-|ui_event_battlepass_background
-|ui_event_battlepass_icon_progress_indicator
-|ui_event_battlepass_popup_info
-|ui_event_battlepass_popup_button_x
-|ui_event_battlepass_popup_premium
-|ui_event_battlepass_popup_button_x
-|ui_event_cardgame_popup_background
-|ui_event_cardgame_zone_super_30
-|ui_event_cardgame_zone_super_60
-|ui_event_splash_background
-|ui_game_logo_small
-|ui_event_menu_background_render
-|ui_event_menu_background_studio
-|ui_event_popup_reward_free_background
-|ui_event_logo_big
-|ui_event_logo_small
+|Asset Name                                         |Image          |
+|:---                                               |:---:          |
+|ui\_event\_logo\_big                               |
+|ui\_event\_logo\_small                             |
+|ui\_game\_logo\_big                                |
+|ui\_game\_logo\_small                              |
+|ui\_lucky\_draw\_frame                             |
+|ui\_lucky\_draw\_logo                              |
+|ui\_lucky\_draw\_button                            |
+|ui\_lucky\_draw\_bg                                |
+|ui\_lucky\_draw\_icon                              |
+|ui\_lucky\_draw\_center\_[**background**]          |
+|ui\_lucky\_draw\_center\_[**needle**]              |
+|ui\_lucky\_draw\_popup\_call\_to\_action\_bg       |
+|ui\_lucky\_draw\_popup\_button\_x                  |
+|ui\_lucky\_draw\_popup\_button\_go                 |
+|ui\_event\_popup\_offer\_background                |
+|ui\_event\_popup\_offer\_frame\_item               |
+|ui\_event\_popup\_offer\_frame\_time               |
+|ui\_event\_popup\_offer\_frame\_title              |
+|ui\_event\_popop\_offer\_showroom                  |
+|ui\_event\_popup\_offer\_button\_x                 |
+|ui\_event\_popup\_offer\_button\_purchase          |
+|ui\_event\_popup\_offer\_value\_tag                |
+|ui\_event\_popup\_generic\_background              |
+|ui\_event\_popup\_generic\_frame\_item             |
+|ui\_event\_battlepass\_background                  |
+|ui\_event\_battlepass\_icon\_progress\_indicator   |
+|ui\_event\_battlepass\_popup\_info                 |
+|ui\_event\_battlepass\_popup\_button\_x            |
+|ui\_event\_battlepass\_popup\_premium              |
+|ui\_event\_battlepass\_popup\_button\_x            |
+|ui\_event\_cardgame\_popup\_background             |
+|ui\_event\_cardgame\_zone\_super\_30               |
+|ui\_event\_cardgame\_zone\_super\_60               |
+|ui\_event\_splash\_background                      |
+|ui\_event\_menu\_background\_render                |
+|ui\_event\_menu\_background\_studio                |
+|ui\_event\_popup\_reward\_free\_background         |
 
 
 
