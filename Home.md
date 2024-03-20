@@ -51,16 +51,16 @@ UI Naming
 [ui_event_logo_small]                           :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/
 [ui_game_logo_big]                              :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/
 [ui_game_logo_small]                            :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/
-[ui_lucky_draw_background]                      :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/lucky_draw/ui_lucky_draw_background.png
-[ui_lucky_draw_center_background]               :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/lucky_draw/ui_lucky_draw_center_background.png
-[ui_lucky_draw_center_needle]                   :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/lucky_draw/ui_lucky_draw_center_needle.png
-[ui_lucky_draw_frame]                           :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/lucky_draw/ui_lucky_draw_frame .png
-[ui_lucky_draw_icon]                            :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/lucky_draw/ui_lucky_draw_icon.png
-[ui_lucky_draw_logo]                            :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/lucky_draw/ui_lucky_draw_logo.png
-[ui_lucky_draw_panel_bottom]                    :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/lucky_draw/ui_lucky_draw_panel_bottom.png
-[ui_lucky_draw_popup_button_go]                 :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/lucky_draw/ui_lucky_draw_popup_button_go.png
-[ui_lucky_draw_popup_button_x]                  :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/lucky_draw/ui_lucky_draw_popup_button_x.png
-[ui_lucky_draw_popup_call_to_action_bg]         :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/lucky_draw/ui_lucky_draw_popup_call_to_action_bg.png
+[ui_lucky_draw_background]                      :https://github.com/AbdullahAlaskari/VertigoAnims/wiki_files/images_event/lucky_draw/ui_lucky_draw_background.png
+[ui_lucky_draw_center_background]               :https://github.com/AbdullahAlaskari/VertigoAnims/wiki_files/images_event/lucky_draw/ui_lucky_draw_center_background.png
+[ui_lucky_draw_center_needle]                   :https://github.com/AbdullahAlaskari/VertigoAnims/wiki_files/images_event/lucky_draw/ui_lucky_draw_center_needle.png
+[ui_lucky_draw_frame]                           :https://github.com/AbdullahAlaskari/VertigoAnims/main/images_event/lucky_draw/ui_lucky_draw_frame .png
+[ui_lucky_draw_icon]                            :https://github.com/AbdullahAlaskari/VertigoAnims/main/images_event/lucky_draw/ui_lucky_draw_icon.png
+[ui_lucky_draw_logo]                            :https://github.com/AbdullahAlaskari/VertigoAnims/main/images_event/lucky_draw/ui_lucky_draw_logo.png
+[ui_lucky_draw_panel_bottom]                    :https://github.com/AbdullahAlaskari/VertigoAnims/wiki_files/images_event/lucky_draw/ui_lucky_draw_panel_bottom.png
+[ui_lucky_draw_popup_button_go]                 :https://github.com/AbdullahAlaskari/VertigoAnims/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_button_go.png
+[ui_lucky_draw_popup_button_x]                  :https://github.com/AbdullahAlaskari/VertigoAnims/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_button_x.png
+[ui_lucky_draw_popup_call_to_action_bg]         :https://github.com/AbdullahAlaskari/VertigoAnims/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_call_to_action_bg.png
 [ui_event_popup_offer_background]               :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/
 [ui_event_popup_offer_frame_item]               :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/
 [ui_event_popup_offer_frame_time]               :https://github.com/AbdullahAlaskari/VertigoAnims/blob/main/images_event/
