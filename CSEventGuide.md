@@ -53,7 +53,7 @@
 > *Background is shared between both popups
 
 [ui_l_d_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_ref.png
-[ui_l_d_c_t_a_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_call_to_action_ref.png
+[ui_l_d_c_t_a_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_call_to_action_ref.png
 [ui_l_d_p_i_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_info_ref.png
 [ui_l_d_p_c_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_compensate_ref.png
 
