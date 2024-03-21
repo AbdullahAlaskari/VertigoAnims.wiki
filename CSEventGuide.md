@@ -24,6 +24,13 @@ Event workflow to be adjusted
 |ui_game_logo_big                               |![ui_g_l_b][ui_g_l_b]  |
 |ui_game_logo_small                             |![ui_g_l_s][ui_g_l_s]  |
 
+[ui_e_l_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/ui_event_logo_big.png
+[ui_e_l_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/ui_event_logo_small.png
+[ui_g_l_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/ui_game_logo_big.png
+[ui_g_l_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/ui_game_logo_small.png
+
+
+
 # Lucky Draw
 
 ![ui_l_d_ref][ui_l_d_ref]   
@@ -115,17 +122,52 @@ Event workflow to be adjusted
 [ui_e_p_o_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_ref.png
 [ui_e_p_o_s_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popop_offer_showroom_ref.png
 
+[ui_e_p_o_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popop_offer_showroom.png
+[ui_e_p_o_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_background.png
+[ui_e_p_o_b_p]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_button_purchase.png
+[ui_e_p_o_b_x]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_button_x.png
+[ui_e_p_o_f_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_frame_item.png
+[ui_e_p_o_f_t]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_frame_time.png
+[ui_e_p_o_f_t]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_frame_title.png
+[ui_e_p_o_v_t]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_value_tag.png
+
+
+
+# Battlepass
+
+![ui_e_bp_ref][ui_e_bp_ref]
+
+|Asset Name                                     |Image          |
+|:---                                           |:---:          |
+|ui_event_battlepass_background                 |![ui_e_bp_bg][ui_e_bp_bg]
+|ui_event_battlepass_icon_progress_indicator    |![ui_e_bp_i_p_i][ui_e_bp_i_p_i]
+
+|Asset Name                                     |Image          |
+|:---                                           |:---:          |
+|ui_event_battlepass_popup_info                 |![ui_e_bp_p_i][ui_e_bp_p_i]
+|ui_event_battlepass_popup_button_x             |![ui_e_bp_p_b_x][ui_e_bp_p_b_x]
+|ui_event_battlepass_popup_premium              |![ui_e_bp_p_p][ui_e_bp_p_p]
+|ui_event_battlepass_popup_fullscreen_button_x  |![ui_e_bp_p_fs_b_x][ui_e_bp_p_fs_b_x]
+|ui_battlepass_levelup_bg                       |![ui_e_bp_lu_bg][ui_e_bp_lu_bg]
+
+
+[ui_e_bp_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/battlepass/ui_event_battlepass_ref.png
+[ui_e_bp_p_p_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/battlepass/ui_event_battlepass_popup_premium_ref.png
+[ui_e_bp_p_i_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/battlepass/ui_event_battlepass_popup_info_ref.png
+[ui_e_bp_lu_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/battlepass/ui_event_battlepass_levelup_ref.png
+
+
+[ui_e_bp_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
+[ui_e_bp_i_p_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
+[ui_e_bp_p_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
+[ui_e_bp_p_b_x]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
+[ui_e_bp_p_p]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
+[ui_e_bp_p_b_x]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
 
 
 UI Naming
 |Asset Name                                     |Image          |
 |:---                                           |:---:          |
-|ui_event_battlepass_background                 |![ui_e_bp_bg][ui_e_bp_bg]
-|ui_event_battlepass_icon_progress_indicator    |![ui_e_bp_i_p_i][ui_e_bp_i_p_i]
-|ui_event_battlepass_popup_info                 |![ui_e_bp_p_i][ui_e_bp_p_i]
-|ui_event_battlepass_popup_button_x             |![ui_e_bp_p_b_x][ui_e_bp_p_b_x]
-|ui_event_battlepass_popup_premium              |![ui_e_bp_p_p][ui_e_bp_p_p]
-|ui_event_battlepass_popup_button_x             |![ui_e_bp_p_b_x][ui_e_bp_p_b_x]
 |ui_event_cardgame_popup_background             |![ui_e_cg_p_bg][ui_e_cg_p_bg]
 |ui_event_cardgame_zone_super_30                |![ui_e_cg_z_s_30][ui_e_cg_z_s_30]
 |ui_event_cardgame_zone_super_60                |![ui_e_cg_z_s_60][ui_e_cg_z_s_60]
@@ -137,25 +179,10 @@ UI Naming
 
 
 
-[ui_e_l_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/ui_event_logo_big.png
-[ui_e_l_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/ui_event_logo_small.png
-[ui_g_l_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/ui_game_logo_big.png
-[ui_g_l_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/ui_game_logo_small.png
 
-[ui_e_p_o_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popop_offer_showroom.png
-[ui_e_p_o_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_background.png
-[ui_e_p_o_b_p]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_button_purchase.png
-[ui_e_p_o_b_x]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_button_x.png
-[ui_e_p_o_f_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_frame_item.png
-[ui_e_p_o_f_t]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_frame_time.png
-[ui_e_p_o_f_t]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_frame_title.png
-[ui_e_p_o_v_t]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_value_tag.png
-[ui_e_bp_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
-[ui_e_bp_i_p_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
-[ui_e_bp_p_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
-[ui_e_bp_p_b_x]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
-[ui_e_bp_p_p]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
-[ui_e_bp_p_b_x]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
+
+
+
 [ui_e_cg_p_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
 [ui_e_cg_z_s_30]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
 [ui_e_cg_z_s_60]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
