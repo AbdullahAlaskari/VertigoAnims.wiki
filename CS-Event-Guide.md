@@ -30,27 +30,33 @@ Event workflow to be adjusted
 
 |Asset Name                                     |Image			|Size in PX	|
 |:---                                           |:---:			|:---:		|
-|ui_event_logo_big                              |![ui_e_l_b][ui_e_l_b]	|
-|ui_event_logo_small                            |![ui_e_l_s][ui_e_l_s]	|
-|ui_game_logo_big                               |![ui_g_l_b][ui_g_l_b]	|
-|ui_game_logo_small                             |![ui_g_l_s][ui_g_l_s]	|
+|ui_event_logo_big                              |![][ui_e_l_b]		|512x256	|
+|ui_event_logo_small                            |![][ui_e_l_s]		|256x128	|
+|ui_game_logo_big                               |![][ui_g_l_b]		|512x64		|
+|ui_game_logo_small                             |![][ui_g_l_s]		|256x32		|
+|ui_game_logo_b_big                             |![][ui_g_l_b_b]	|256x128	|
+|ui_game_logo_b_small                           |![][ui_g_l_b_s]	|128x64		|
+
 
 [ui_e_l_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/ui_event_logo_big.png
 [ui_e_l_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/ui_event_logo_small.png
 [ui_g_l_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/ui_game_logo_big.png
 [ui_g_l_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/ui_game_logo_small.png
-
+[ui_g_l_b_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/ui_game_logo_b_big.png
+[ui_g_l_b_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/ui_game_logo_b_small.png
 
 
 # Lucky Draw
 
-![ui_l_d_ref][ui_l_d_ref]   
+![ui_l_d_ref][ui_l_d_ref]
 
-|Asset Name                                     |Image				|Size in PX	|
-|:---                                           |:---:				|:---:		|
-|ui_lucky_draw_background                       |![ui_l_d_bg][ui_l_d_bg]	|
+> This reference image is 2520x1080px
+
+|Asset Name					|Image				|Size in PX	|
+|:---						|:---:				|:---:		|
+|ui_lucky_draw_background                       |![ui_l_d_bg][ui_l_d_bg]	|2100x900
 |ui_lucky_draw_center_background                |![ui_l_d_c_bg][ui_l_d_c_bg]	|
-|ui_lucky_draw_center_[**needle**] [1](#Notes) |![ui_l_d_c_n][ui_l_d_c_n]	|
+|ui_lucky_draw_center_[**needle**] [1](#Notes)	|![ui_l_d_c_n][ui_l_d_c_n]	|
 |ui_lucky_draw_frame                            |![ui_l_d_f][ui_l_d_f]		|
 |ui_lucky_draw_icon                             |![ui_l_d_i][ui_l_d_i]		|
 |ui_lucky_draw_logo                             |![ui_l_d_l][ui_l_d_l]		|
