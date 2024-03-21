@@ -20,6 +20,8 @@ UI Naming
 |ui_lucky_draw_popup_button_go                  |![ui_l_d_p_b_go][ui_l_d_p_b_go]
 |ui_lucky_draw_popup_button_x                   |![ui_l_d_p_b_x][ui_l_d_p_b_x]
 |ui_lucky_draw_popup_call_to_action_background  |![ui_l_d_p_c_t_a_b][ui_l_d_p_c_t_a_b]
+|ui_lucky_draw_popup_background                 |![ui_l_d_p_f_i_b][ui_l_d_p_f_i_b]
+|ui_lucky_draw_popup_frame_item                 |![ui_l_d_p_f_i][ui_l_d_p_f_i]
 |ui_event_popup_offer_background                |![ui_e_p_o_b][ui_e_p_o_b]
 |ui_event_popup_offer_frame_item                |![ui_e_p_o_f_i][ui_e_p_o_f_i]
 |ui_event_popup_offer_frame_time                |![ui_e_p_o_f_t][ui_e_p_o_f_t]
@@ -28,8 +30,6 @@ UI Naming
 |ui_event_popup_offer_button_x                  |![ui_e_p_o_b_x][ui_e_p_o_b_x]
 |ui_event_popup_offer_button_purchase           |![ui_e_p_o_b_p][ui_e_p_o_b_p]
 |ui_event_popup_offer_value_tag                 |![ui_e_p_o_v_t][ui_e_p_o_v_t]
-|ui_event_popup_generic_background              |![ui_e_p_g_b][ui_e_p_g_b]
-|ui_event_popup_generic_frame_item              |![ui_e_p_g_f_i][ui_e_p_g_f_i]
 |ui_event_battlepass_background                 |![ui_e_bp_b][ui_e_bp_b]
 |ui_event_battlepass_icon_progress_indicator    |![ui_e_bp_i_p_i][ui_e_bp_i_p_i]
 |ui_event_battlepass_popup_info                 |![ui_e_bp_p_i][ui_e_bp_p_i]
@@ -62,9 +62,9 @@ UI Naming
 [ui_l_d_p_b_x]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_button_x.png
 [ui_l_d_p_c_t_a_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_call_to_action_background.png
 [ui_l_d_p_g_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_generic_background.png
-[ui_l_d_p_g_f_i_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_generic_frame_item_background.png
-[ui_l_d_p_g_f_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_generic_frame_item.png
-[ui_l_d_p_g_f_i_e]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_generic_frame_item_example.png
+[ui_l_d_p_f_i_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_frame_item_background.png
+[ui_l_d_p_f_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_frame_item.png
+[ui_l_d_p_g_f_i_e]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_frame_item_example.png
 [ui_e_p_o_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popop_offer_showroom.png
 [ui_e_p_o_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_background.png
 [ui_e_p_o_b_p]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_button_purchase.png
