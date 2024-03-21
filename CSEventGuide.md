@@ -1,13 +1,19 @@
-General Content
+# Main Content
+
 |Asset Name                                     |Image          |
 |:---                                           |:---:          |
-|ui_event_logo_big                              |![ui_e_l_b][ui_e_l_b]
-|ui_event_logo_small                            |![ui_e_l_s][ui_e_l_s]
-|ui_game_logo_big                               |![ui_g_l_b][ui_g_l_b]
-|ui_game_logo_small                             |![ui_g_l_s][ui_g_l_s]
+|ui_event_logo_big                              |![ui_e_l_b][ui_e_l_b]  |
+|ui_event_logo_small                            |![ui_e_l_s][ui_e_l_s]  |
+|ui_game_logo_big                               |![ui_g_l_b][ui_g_l_b]  |
+|ui_game_logo_small                             |![ui_g_l_s][ui_g_l_s]  |
 
 
-UI Naming
+# Lucky Draw
+
+![ui_l_d_ref][ui_l_d_ref]
+
+[ui_l_d_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_ref.png
+
 |Asset Name                                     |Image          |
 |:---                                           |:---:          |
 |ui_lucky_draw_background                       |![ui_l_d_bg][ui_l_d_bg]
@@ -17,11 +23,46 @@ UI Naming
 |ui_lucky_draw_icon                             |![ui_l_d_i][ui_l_d_i]
 |ui_lucky_draw_logo                             |![ui_l_d_l][ui_l_d_l]
 |ui_lucky_draw_panel_bottom                     |![ui_l_d_p_b][ui_l_d_p_b]
-|ui_lucky_draw_popup_background                 |![ui_l_d_p_bg][ui_l_d_p_bg]
+
+
+
+## Lucky Draw Call to Action
+
+![ui_l_d_c_t_a_ref][ui_l_d_c_t_a_ref]
+
+[ui_l_d_c_t_a_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_call_to_action_ref.png
+
+|Asset Name                                     |Image          |
+|:---                                           |:---:          |
 |ui_lucky_draw_popup_button_go                  |![ui_l_d_p_b_go][ui_l_d_p_b_go]
 |ui_lucky_draw_popup_button_x                   |![ui_l_d_p_b_x][ui_l_d_p_b_x]
 |ui_lucky_draw_popup_call_to_action_background  |![ui_l_d_p_c_t_a_bg][ui_l_d_p_c_t_a_bg]
+
+## Lucky Draw Popups
+
+### Info Popup
+![ui_l_d_p_i_ref][ui_l_d_p_i_ref]
+[ui_l_d_p_i_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_info_ref.png
+
+|Asset Name                                     |Image          |
+|:---                                           |:---:          |
+|ui_lucky_draw_popup_background*                |![ui_l_d_p_bg][ui_l_d_p_bg]
 |ui_lucky_draw_popup_frame_item                 |![ui_l_d_p_f_i][ui_l_d_p_f_i]
+
+
+### Compensate Popup
+![ui_l_d_p_c_ref][ui_l_d_p_c_ref]
+[ui_l_d_p_c_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_compensate_ref.png
+
+|Asset Name                                     |Image          |
+|:---                                           |:---:          |
+|ui_lucky_draw_popup_background*                |![ui_l_d_p_bg][ui_l_d_p_bg]
+
+
+
+UI Naming
+|Asset Name                                     |Image          |
+|:---                                           |:---:          |
 |ui_event_popup_offer_background                |![ui_e_p_o_bg][ui_e_p_o_bg]
 |ui_event_popup_offer_frame_item                |![ui_e_p_o_f_i][ui_e_p_o_f_i]
 |ui_event_popup_offer_frame_time                |![ui_e_p_o_f_t][ui_e_p_o_f_t]
