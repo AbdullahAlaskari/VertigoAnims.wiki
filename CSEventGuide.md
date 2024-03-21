@@ -142,14 +142,33 @@ Event workflow to be adjusted
 |ui_event_battlepass_background                 |![ui_e_bp_bg][ui_e_bp_bg]
 |ui_event_battlepass_icon_progress_indicator    |![ui_e_bp_i_p_i][ui_e_bp_i_p_i]
 
+## BattlePass Popups
+
+### Premium Pass
+
+![ui_e_bp_p_p_ref][ui_e_bp_p_p_ref]
+
+|Asset Name                                     |Image          |
+|:---                                           |:---:          |
+|ui_event_battlepass_popup_premium              |![ui_e_bp_p_p][ui_e_bp_p_p]
+|ui_event_battlepass_popup_fullscreen_button_x  |![ui_e_bp_p_fs_b_x][ui_e_bp_p_fs_b_x]
+
+### Battlepass Info
+
+![ui_e_bp_p_i_ref][ui_e_bp_p_i_ref]
+
 |Asset Name                                     |Image          |
 |:---                                           |:---:          |
 |ui_event_battlepass_popup_info                 |![ui_e_bp_p_i][ui_e_bp_p_i]
 |ui_event_battlepass_popup_button_x             |![ui_e_bp_p_b_x][ui_e_bp_p_b_x]
-|ui_event_battlepass_popup_premium              |![ui_e_bp_p_p][ui_e_bp_p_p]
-|ui_event_battlepass_popup_fullscreen_button_x  |![ui_e_bp_p_fs_b_x][ui_e_bp_p_fs_b_x]
-|ui_battlepass_levelup_bg                       |![ui_e_bp_lu_bg][ui_e_bp_lu_bg]
 
+### Battlepass Level Up
+
+![ui_e_bp_lu_ref][ui_e_bp_lu_ref]
+
+|Asset Name                                     |Image          |
+|:---                                           |:---:          |
+|ui_battlepass_levelup_bg                       |![ui_e_bp_lu_bg][ui_e_bp_lu_bg]
 
 [ui_e_bp_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/battlepass/ui_event_battlepass_ref.png
 [ui_e_bp_p_p_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/battlepass/ui_event_battlepass_popup_premium_ref.png
