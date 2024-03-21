@@ -1,10 +1,15 @@
-UI Naming
+General Content
 |Asset Name                                     |Image          |
 |:---                                           |:---:          |
 |ui_event_logo_big                              |![ui_e_l_b][ui_e_l_b]
 |ui_event_logo_small                            |![ui_e_l_s][ui_e_l_s]
 |ui_game_logo_big                               |![ui_g_l_b][ui_g_l_b]
 |ui_game_logo_small                             |![ui_g_l_s][ui_g_l_s]
+
+
+UI Naming
+|Asset Name                                     |Image          |
+|:---                                           |:---:          |
 |ui_lucky_draw_background                       |![ui_l_d_bg][ui_l_d_bg]
 |ui_lucky_draw_center_background                |![ui_l_d_c_bg][ui_l_d_c_bg]
 |ui_lucky_draw_center_[**needle**]              |![ui_l_d_c_n][ui_l_d_c_n]
