@@ -8,7 +8,11 @@
     - [Info Popup](#Info-Popup)
     - [Compensate Popup](#Compensate-Popup)
   - [Notes](#Notes)
-
+- [Card Game](#Card-Game)
+  - [Popups](#Card-Game-Popups)
+    - [Card Game Popup](#Card-Game-Popups)
+    - [Super Zone 30 Info Popup](#Super-Zone-30-Info-Popup)
+    - [Super Zone 60 Info Popup](#Super-Zone-60-Info-Popup)
 
 
 # Workflow
@@ -193,21 +197,63 @@ Event workflow to be adjusted
 
 
 
-UI Naming
+# Card Game
+
+![ui_e_cg_ref][ui_e_cg_ref]
+
+|Asset Name                                     |Image          |
+|:---                                           |:---:          |
+|ui_event_cardgane_zone_super_30                |![ui_e_cg_z_s_30][ui_e_cg_z_s_30]
+|ui_event_cardgane_zone_super_60                |![ui_e_cg_z_s_60][ui_e_cg_z_s_60]
+
+
+## Card Game Popups
+
+### Card Game Popup
+
+![ui_e_cg_p_ref][ui_e_cg_p_ref]
+
 |Asset Name                                     |Image          |
 |:---                                           |:---:          |
 |ui_event_cardgame_popup_background             |![ui_e_cg_p_bg][ui_e_cg_p_bg]
-|ui_event_cardgame_zone_super_30                |![ui_e_cg_z_s_30][ui_e_cg_z_s_30]
-|ui_event_cardgame_zone_super_60                |![ui_e_cg_z_s_60][ui_e_cg_z_s_60]
+
+
+### Super Zone 30 Info Popup
+
+![ui_e_cg_i_30_ref][ui_e_cg_i_30_ref]
+
+|Asset Name                                     |Image          |
+|:---                                           |:---:          |
+|ui_event_cardgane_zone_super_30_info           |![ui_e_cg_z_s_30_i][ui_e_cg_z_s_30_i]
+
+### Super Zone 60 Info Popup
+
+![ui_e_cg_i_60_ref][ui_e_cg_i_60_ref]
+
+|Asset Name                                     |Image          |
+|:---                                           |:---:          |
+|ui_event_cardgane_zone_super_60_info           |![ui_e_cg_z_s_60_i][ui_e_cg_z_s_60_i]
+
+
+[ui_e_cg_i_30_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgame_info_30_ref.png
+[ui_e_cg_i_60_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgame_info_60_ref.png
+[ui_e_cg_p_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgame_popup_background.png
+[ui_e_cg_p_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgame_popup_ref.png
+[ui_e_cg_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgame_ref.png
+[ui_e_cg_z_s_30]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgane_zone_super_30.png
+[ui_e_cg_z_s_30_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgane_zone_super_30_info.png
+[ui_e_cg_z_s_60]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgane_zone_super_60.png
+[ui_e_cg_z_s_60_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgane_zone_super_60_info.png
+
+
+
+UI Naming
+|Asset Name                                     |Image          |
+|:---                                           |:---:          |
 |ui_event_splash_background                     |![ui_e_s_bg][ui_e_s_bg]
 |ui_event_menu_background_render                |![ui_e_m_bg_r][ui_e_m_bg_r]
 |ui_event_menu_background_studio                |![ui_e_m_bg_s][ui_e_m_bg_s]
 |ui_event_popup_reward_free_background          |![ui_e_p_r_f_bg][ui_e_p_r_f_bg]
-
-
-
-
-
 
 
 
