@@ -62,9 +62,9 @@ UI Naming
 [ui_l_d_p_b_x]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_button_x.png
 [ui_l_d_p_c_t_a_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_call_to_action_background.png
 [ui_l_d_p_g_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_generic_background.png
-[ui_l_d_p_g_f_i_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_generic_frame_item.png
+[ui_l_d_p_g_f_i_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_generic_frame_item_background.png
 [ui_l_d_p_g_f_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_generic_frame_item.png
-[ui_l_d_p_g_f_i_e]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_generic_frame_item.png
+[ui_l_d_p_g_f_i_e]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/lucky_draw/ui_lucky_draw_popup_generic_frame_item_example.png
 [ui_e_p_o_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popop_offer_showroom.png
 [ui_e_p_o_b]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_background.png
 [ui_e_p_o_b_p]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/offer/ui_event_popup_offer_button_purchase.png
