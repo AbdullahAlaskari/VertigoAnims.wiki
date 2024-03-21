@@ -20,7 +20,7 @@ UI Naming
 |ui_lucky_draw_popup_background                 |![ui_l_d_p_bg][ui_l_d_p_bg]
 |ui_lucky_draw_popup_button_go                  |![ui_l_d_p_b_go][ui_l_d_p_b_go]
 |ui_lucky_draw_popup_button_x                   |![ui_l_d_p_b_x][ui_l_d_p_b_x]
-|ui_lucky_draw_popup_call_to_action_background  |![ui_l_d_p_c_t_a_b][ui_l_d_p_c_t_a_b]
+|ui_lucky_draw_popup_call_to_action_background  |![ui_l_d_p_c_t_a_bg][ui_l_d_p_c_t_a_bg]
 |ui_lucky_draw_popup_frame_item                 |![ui_l_d_p_f_i][ui_l_d_p_f_i]
 |ui_event_popup_offer_background                |![ui_e_p_o_bg][ui_e_p_o_bg]
 |ui_event_popup_offer_frame_item                |![ui_e_p_o_f_i][ui_e_p_o_f_i]
