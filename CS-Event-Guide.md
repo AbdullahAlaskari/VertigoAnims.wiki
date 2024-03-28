@@ -223,8 +223,8 @@ Event workflow to be adjusted
 
 |Asset Name                                     |Image					|Size in PX	|
 |:---                                           |:---:					|:---:		|
-|ui_event_cardgane_zone_super_30                |![ui_e_cg_z_s_30][ui_e_cg_z_s_30]	|
-|ui_event_cardgane_zone_super_60                |![ui_e_cg_z_s_60][ui_e_cg_z_s_60]	|
+|ui_event_cardgame_zone_super_30                |![ui_e_cg_z_s_30][ui_e_cg_z_s_30]	|
+|ui_event_cardgame_zone_super_60                |![ui_e_cg_z_s_60][ui_e_cg_z_s_60]	|
 
 
 ## Card Game Popups
@@ -244,7 +244,7 @@ Event workflow to be adjusted
 
 |Asset Name                                     |Image          			|Size in PX	|
 |:---                                           |:---:          			|:---:		|
-|ui_event_cardgane_zone_super_30_info           |![ui_e_cg_z_s_30_i][ui_e_cg_z_s_30_i]	|
+|ui_event_cardgame_zone_super_30_info           |![ui_e_cg_z_s_30_i][ui_e_cg_z_s_30_i]	|
 
 ### Super Zone 60 Info Popup
 
@@ -252,7 +252,7 @@ Event workflow to be adjusted
 
 |Asset Name                                     |Image          			|Size in PX	|
 |:---                                           |:---:          			|:---:		|
-|ui_event_cardgane_zone_super_60_info           |![ui_e_cg_z_s_60_i][ui_e_cg_z_s_60_i]	|
+|ui_event_cardgame_zone_super_60_info           |![ui_e_cg_z_s_60_i][ui_e_cg_z_s_60_i]	|
 
 
 [ui_e_cg_i_30_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgame_info_30_ref.png
@@ -260,10 +260,10 @@ Event workflow to be adjusted
 [ui_e_cg_p_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgame_popup_background.png
 [ui_e_cg_p_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgame_popup_ref.png
 [ui_e_cg_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgame_ref.png
-[ui_e_cg_z_s_30]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgane_zone_super_30.png
-[ui_e_cg_z_s_30_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgane_zone_super_30_info.png
-[ui_e_cg_z_s_60]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgane_zone_super_60.png
-[ui_e_cg_z_s_60_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgane_zone_super_60_info.png
+[ui_e_cg_z_s_30]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgame_zone_super_30.png
+[ui_e_cg_z_s_30_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgame_zone_super_30_info.png
+[ui_e_cg_z_s_60]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgame_zone_super_60.png
+[ui_e_cg_z_s_60_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgame_zone_super_60_info.png
 
 # Menu
 
