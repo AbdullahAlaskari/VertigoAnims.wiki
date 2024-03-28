@@ -163,9 +163,9 @@ Event workflow to be adjusted
 
 |Asset Name					|Image				|Size in PX	|
 |:---						|:---:				|:---:		|
-|ui_event_battlepass_background			|![ui_e_bp_bg][ui_e_bp_bg]	|
-|ui_event_battlepass_menu_status		|![ui_e_bp_m_s][ui_e_bp_m_s]	|
-|ui_event_battlepass_progress_indicator		|![ui_e_bp_p_i][ui_e_bp_p_i]	|
+|ui_event_battlepass_background			|![ui_e_bp_bg][ui_e_bp_bg]	|2100x900	|
+|ui_event_battlepass_menu_status		|![ui_e_bp_m_s][ui_e_bp_m_s]	|		|
+|ui_event_battlepass_progress_indicator		|![ui_e_bp_p_i][ui_e_bp_p_i]	|		|
 
 
 ## BattlePass Popups
