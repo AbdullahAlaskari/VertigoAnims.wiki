@@ -3,23 +3,30 @@
 - [Workflow](#Workflow)
 - [Shared Content](#Shared-Content)
 - [Lucky Draw](#Lucky-Draw)
-  - [Call to Action](#Lucky-Draw-Call-to-Action)
-  - [Lucky Draw Popups](#Lucky-Draw-Popups)
-    - [Info Popup](#Info-Popup)
-    - [Compensate Popup](#Compensate-Popup)
-  - [Notes](#Notes)
+	- [Call to Action](#Lucky-Draw-Call-to-Action)
+	- [Lucky Draw Popups](#Lucky-Draw-Popups)
+		- [Info Popup](#Info-Popup)
+		- [Compensate Popup](#Compensate-Popup)
+		- [Notes](#Notes)
 - [Event Offer](#Event-Offer)
-  - [Showroom](#Showroom)
+	- [Showroom](#Showroom)
 - [Battlepass](#Battlepass)
-  - [BattlePass Popups](#BattlePass-Popups)
-    - [Premium Pass](#Premium-Pass)
-    - [Battlepass Info](#Battlepass-Info)
-    - [Battlepass Level Up](#Battlepass-Level-Up)
+	- [BattlePass Popups](#BattlePass-Popups)
+		- [Premium Pass](#Premium-Pass)
+		- [Battlepass Info](#Battlepass-Info)
+		- [Battlepass Level Up](#Battlepass-Level-Up)
 - [Card Game](#Card-Game)
-  - [Popups](#Card-Game-Popups)
-    - [Card Game Popup](#Card-Game-Popups)
-    - [Super Zone 30 Info Popup](#Super-Zone-30-Info-Popup)
-    - [Super Zone 60 Info Popup](#Super-Zone-60-Info-Popup)
+	- [Popups](#Card-Game-Popups)
+		- [Card Game Popup](#Card-Game-Popups)
+			- [Super Zone 30 Info Popup](#Super-Zone-30-Info-Popup)
+			- [Super Zone 60 Info Popup](#Super-Zone-60-Info-Popup)
+- [Menu](#Menu)
+	- [Main Menu](#Main-Menu)
+	- [Arsneal](#Arsneal)
+- [Popups](#Popups)
+	- [Free Consumable Popup](#Free-Consumable-Popup)
+- [Splash](#Splash)
+- [Album Cover](#Album-Cover)
 
 
 # Workflow
@@ -258,7 +265,7 @@ Event workflow to be adjusted
 [ui_e_cg_z_s_60]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgane_zone_super_60.png
 [ui_e_cg_z_s_60_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgane_zone_super_60_info.png
 
-# Main Menu
+# Menu
 
 ## Main Menu
 
