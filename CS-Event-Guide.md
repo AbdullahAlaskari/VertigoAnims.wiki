@@ -314,3 +314,13 @@ Event workflow to be adjusted
 [ui_e_s_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/splash/ui_event_splash_ref.png
 [ui_e_s_flare]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/splash/ui_event_splash_flare.png
 [ui_e_s_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/splash/ui_event_splash_background.png
+
+
+# Album Cover
+
+|Asset Name					|Image					|Size in PX	|
+|:---						|:---:					|:---:		|
+|album_cover_deadly_drift			|![a_c_deadly_drift][a_c_deadly_drift]	|1024x1024	|
+
+
+[a_c_deadly_drift]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/album/album_cover_deadly_drift.png
