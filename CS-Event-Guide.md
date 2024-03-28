@@ -161,10 +161,11 @@ Event workflow to be adjusted
 
 ![ui_e_bp_ref][ui_e_bp_ref]
 
-|Asset Name                                     |Image				|Size in PX	|
-|:---                                           |:---:				|:---:		|
-|ui_event_battlepass_background                 |![ui_e_bp_bg][ui_e_bp_bg]	|
-|ui_event_battlepass_progress_indicator         |![ui_e_bp_p_i][ui_e_bp_p_i]	|
+|Asset Name					|Image				|Size in PX	|
+|:---						|:---:				|:---:		|
+|ui_event_battlepass_background			|![ui_e_bp_bg][ui_e_bp_bg]	|
+|ui_event_battlepass_menu_status		|![ui_e_bp_m_s][ui_e_bp_m_s]	|
+|ui_event_battlepass_progress_indicator		|![ui_e_bp_p_i][ui_e_bp_p_i]	|
 
 
 ## BattlePass Popups
@@ -206,6 +207,7 @@ Event workflow to be adjusted
 [ui_e_bp_lu_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/battlepass/ui_event_battlepass_levelup_ref.png
 
 [ui_e_bp_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/battlepass/ui_event_battlepass_background.png
+[ui_e_bp_m_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/battlepass/ui_event_battlepass_menu_status.png
 [ui_e_bp_p_i_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/battlepass/ui_event_battlepass_popup_info_background.png
 [ui_e_bp_p_i_b_x]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/battlepass/ui_event_battlepass_popup_info_button_x.png
 [ui_e_bp_p_lu_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/battlepass/ui_event_battlepass_popup_levelup_background.png
