@@ -258,22 +258,59 @@ Event workflow to be adjusted
 [ui_e_cg_z_s_60]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgane_zone_super_60.png
 [ui_e_cg_z_s_60_i]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/cardgame/ui_event_cardgane_zone_super_60_info.png
 
+# Main Menu
+
+## Main Menu
+
+![ui_e_m_bg_r_ref][ui_e_m_bg_r_ref]
+
+|Asset Name					|Image					|Size in PX	|
+|:---						|:---:					|:---:		|
+|t_event_menu_background_render			|![t_e_m_bg_r][t_e_m_bg_r]		|
 
 
-UI Naming
-|Asset Name                                     |Image					|Size in PX	|
-|:---                                           |:---:          			|:---:		|
-|ui_event_splash_background                     |![ui_e_s_bg][ui_e_s_bg]		|
-|ui_event_menu_background_render                |![ui_e_m_bg_r][ui_e_m_bg_r]		|
-|ui_event_menu_background_studio                |![ui_e_m_bg_s][ui_e_m_bg_s]		|
-|ui_event_popup_reward_free_background          |![ui_e_p_r_f_bg][ui_e_p_r_f_bg]	|
+## Arsneal
+
+![ui_e_m_bg_s_ref][ui_e_m_bg_s_ref]
+
+|Asset Name					|Image					|Size in PX	|
+|:---						|:---:					|:---:		|
+|t_event_menu_background_studio			|![t_e_m_bg_s][t_e_m_bg_s]		|
+|t_event_menu_logo				|![t_e_m_l][t_e_m_l]			|
 
 
+[ui_e_m_bg_r_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/
+[ui_e_m_bg_s_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/
+[t_e_m_bg_r]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/t_event_menu_background_render.tga
+[t_e_m_bg_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/
+[t_e_m_l]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/
 
-[ui_e_cg_p_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
-[ui_e_cg_z_s_30]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
-[ui_e_cg_z_s_60]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
-[ui_e_s_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
-[ui_e_m_bg_r]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
-[ui_e_m_bg_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
-[ui_e_p_r_f_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/
+
+# Popups
+
+## Free Consumable Popup
+
+![ui_e_p_r_f_ref][ui_e_p_r_f_ref]
+
+|Asset Name					|Image					|Size in PX	|
+|:---						|:---:					|:---:		|
+|ui_event_popup_reward_free_background		|![ui_e_p_r_f_bg][ui_e_p_r_f_bg]	|
+
+
+[ui_e_p_r_f_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/popups/ui_event_popup_reward_free_ref.png
+[ui_e_p_r_f_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/popups/ui_event_popup_reward_free_background.png
+
+
+# Splash
+
+![ui_e_s_ref][ui_e_s_ref]
+
+|Asset Name					|Image					|Size in PX	|
+|:---						|:---:					|:---:		|
+|ui_event_splash_background			|![ui_e_s_bg][ui_e_s_bg]		|
+|ui_event_splash_splash				|![ui_e_s_bg][ui_e_s_bg]		|
+
+
+[ui_e_s_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/splash/ui_event_splash_ref.png
+[ui_e_s_flare]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/splash/ui_event_splash_flare.png
+[ui_e_s_bg]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/splash/ui_event_splash_background.png
