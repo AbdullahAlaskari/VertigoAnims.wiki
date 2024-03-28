@@ -279,11 +279,11 @@ Event workflow to be adjusted
 |t_event_menu_logo				|![t_e_m_l][t_e_m_l]			|
 
 
-[ui_e_m_bg_r_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/
-[ui_e_m_bg_s_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/
-[t_e_m_bg_r]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/t_event_menu_background_render.tga
-[t_e_m_bg_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/
-[t_e_m_l]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/
+[ui_e_m_bg_r_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/ui_event_menu_render_ref.png
+[ui_e_m_bg_s_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/ui_event_menu_studio_ref.png
+[t_e_m_bg_r]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/t_event_menu_background_render.png
+[t_e_m_bg_s]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/t_event_menu_background_studio.png
+[t_e_m_l]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/menu/t_event_menu_logo.png
 
 
 # Popups
@@ -308,7 +308,7 @@ Event workflow to be adjusted
 |Asset Name					|Image					|Size in PX	|
 |:---						|:---:					|:---:		|
 |ui_event_splash_background			|![ui_e_s_bg][ui_e_s_bg]		|
-|ui_event_splash_splash				|![ui_e_s_bg][ui_e_s_bg]		|
+|ui_event_splash_flare				|![ui_e_s_flare][ui_e_s_flare]		|
 
 
 [ui_e_s_ref]: https://github.com/AbdullahAlaskari/VertigoAnims/blob/wiki_files/images_event/splash/ui_event_splash_ref.png
